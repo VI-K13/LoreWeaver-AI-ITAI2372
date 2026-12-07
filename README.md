@@ -29,7 +29,7 @@ I chose this project because I enjoy character creation and storytelling and wan
 
 *Character generation with structured attributes, editable drafts, and semantic memory retrieval.*
 
-Additional information is available in the [examples folder](Examples/).
+Additional application demonstrations are available in the [screenshots folder](Screenshots/).
 
 ## Features
 
