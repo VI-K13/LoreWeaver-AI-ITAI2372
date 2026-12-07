@@ -5,7 +5,7 @@ its architecture, key features, and final testing results.
 
 ## Presentation
 
-[Download the PowerPoint](LoreWeaver_AI_Final_Presentation.pptx)
+[Download the PowerPoint](LoreWeaver_ITAI2372_Final_Kurmisheva.pptx)
 
 The presentation covers three main topics.
 
