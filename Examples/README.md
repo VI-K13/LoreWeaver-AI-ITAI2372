@@ -22,7 +22,7 @@ alliance.
 
 ## Example File
 
-[Alex the Vampire Slayer](Alex_the_Vampire_Slayer.json)
+[Alex the Vampire Slayer](Alex_the_Vampire_Slayer_c13fae01.json)
 
 The JSON file demonstrates how LoreWeaver stores and exports
 approved story information, including character profiles,
