@@ -101,9 +101,10 @@ The project went through several development iterations to improve content gener
 | Alexander character creation | 32.88 seconds |
 | World building | 52.40 seconds |
 | Relationship development | 44.30 seconds |
-| Average | 39.61 seconds |
+| Scene generation | 83.10 seconds |
+| **Average** | **48.31 seconds** |
 
-These measurements cover four creative tasks and exclude semantic memory retrieval time. The larger language model produces more detailed responses but requires additional processing time.
+These measurements cover five creative generation tasks and exclude semantic memory retrieval time. More complex requests, such as detailed story generation, require additional processing time. The larger language model and increased generation token limits contribute to longer response times but help produce more detailed and context-aware content. Generation speed depends on the complexity of the request and available GPU resources in Google Colab.
 
 The contradiction detection results apply only to the deliberately introduced contradictions in the selected test cases.
 
@@ -122,6 +123,7 @@ The contradiction detection results apply only to the deliberately introduced co
 - Add a chronological timeline of story events.
 - Support AI-generated character portraits and location illustrations.
 - Deploy the application as a permanent web service.
+- Complex generation requests may take over a minute to complete.
 
 ## Repository Contents
 
