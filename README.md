@@ -98,7 +98,7 @@ The repository includes a fictional project called **Alex the Vampire Slayer** t
 4. Upload the JSON file and click Import.
 5. Select the imported project and explore its canon library.
 
-Additional information is available in the [examples folder](examples/).
+Additional information is available in the [examples folder](Examples/).
 
 ## Testing and Results
 
