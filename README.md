@@ -25,11 +25,11 @@ I chose this project because I enjoy character creation and storytelling and wan
 
 ## Application Preview
 
-![Character Creation](screenshots/02_character_creation_alexander.png)
+![Character Creation](Screenshots/02_character_creation_alexander.png)
 
 *Character generation with structured attributes, editable drafts, and semantic memory retrieval.*
 
-Additional application demonstrations are available in the [screenshots folder](screenshots/).
+Additional application demonstrations are available in the [screenshots folder](Screenshots/).
 
 ## Features
 
@@ -91,7 +91,7 @@ The application remains available while the Colab runtime is active. Export your
 
 The repository includes a fictional project called **Alex the Vampire Slayer** that contains two character profiles, a fictional world, a relationship, and a generated story scene.
 
-1. Download the [example JSON file](examples/Alex_the_Vampire_Slayer.json).
+1. Download the [example JSON file](Examples/Alex_the_Vampire_Slayer_c13fae01.json).
 2. Launch LoreWeaver AI.
 3. Expand the Import and export projects section.
 4. Upload the JSON file and click Import.
@@ -150,9 +150,9 @@ The measurements represent individual observations rather than a standardized pe
 | Resource | Description |
 |---|---|
 | [Source Code](LoreWeaver_ITAI2372_Final_Kurmisheva.ipynb) | Complete application notebook with code, explanations, and testing results |
-| [Example Project](examples/) | Exported fictional project in JSON format with import instructions |
-| [Application Screenshots](screenshots/) | Visual demonstrations of the application's features and testing results |
-| [Final Presentation](presentation/) | Three-slide presentation covering the project overview, solution, and results |
+| [Example Project](Examples/) | Exported fictional project in JSON format with import instructions |
+| [Application Screenshots](Screenshots/) | Visual demonstrations of the application's features and testing results |
+| [Final Presentation](Presentation/) | Three-slide presentation covering the project overview, solution, and results |
 
 ## Conclusion
 
