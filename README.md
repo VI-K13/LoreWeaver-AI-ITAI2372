@@ -45,6 +45,7 @@ Additional application demonstrations are available in the [screenshots folder](
 | Canon Library | Review, edit, save, and delete established story information. |
 | Draft Continuation | Continue unfinished AI-generated content. |
 | Project Management | Create independent fictional projects and import or export them in JSON format. |
+| Access Protection | Requires login credentials and generates a temporary random password to restrict unauthorized access to the application. |
 
 ## Application Workflow
 
@@ -127,6 +128,22 @@ The project went through several development iterations to improve content gener
 These measurements cover five creative generation tasks and exclude semantic memory retrieval time. More complex requests, such as detailed story generation, require additional processing time. The larger language model and increased generation token limits contribute to longer response times but help produce more detailed and context-aware content. Generation speed depends on the complexity of the request and available GPU resources in Google Colab.
 
 The measurements represent individual observations rather than a standardized performance benchmark. The contradiction detection results apply only to the deliberately introduced contradictions in the selected test cases.
+
+## Safety and Security
+
+LoreWeaver uses several safeguards to improve application security
+and maintain user control over AI-generated content.
+
+- Password-protected access to the Gradio interface.
+- Random temporary password generation for each application launch.
+- Restricted file access for project downloads.
+- Independent storage of fictional project records.
+- Human review and approval before saving generated content.
+- Continuity checking to identify potential story inconsistencies.
+
+These safeguards support controlled access and responsible AI use.
+However, the application serves as an educational prototype rather
+than a production-ready multi-user platform.
 
 ## Limitations
 
